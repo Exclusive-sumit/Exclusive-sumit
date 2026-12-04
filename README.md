@@ -14,13 +14,10 @@
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
   <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
 </p>
-
 ## 📊 GitHub Stats
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Exclusive-sumit&show_icons=true&theme=radical" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Exclusive-sumit&layout=compact&theme=radical" />
+  <img src="https://streak-stats.demolab.com/?user=Exclusive-sumit&theme=radical" />
 </p>
-
 ## 🎯 Currently
 - 🔭 Learning: Networking, Linux, Web Security
 - 🌱 Practicing on: TryHackMe / Hack The Box
