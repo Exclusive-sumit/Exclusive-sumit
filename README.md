@@ -21,4 +21,4 @@
 ## 🎯 Currently
 - 🔭 Learning: Networking, Linux, Web Security
 - 🌱 Practicing on: TryHackMe / Hack The Box
-- 📫 Reach me: your-email@example.com
+- 📫 Reach me: mr.sk.0404s@gmail.com
